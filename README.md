@@ -27,6 +27,6 @@
 
 ## Hobby Projects
 
-- [maka-agent](https://github.com/maka-agent/maka-agent): Maka — local-first AI desktop assistant.
+- [maka](https://github.com/apache/maka): Maka — local-first AI desktop assistant.
 - [opencli](https://github.com/jackwener/opencli): OpenCLI — AI-powered CLI for the web.
 - [crabclaw](https://github.com/jackwener/crabclaw): Rust + OpenClaw experiments.
