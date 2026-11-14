@@ -29,4 +29,4 @@
 
 - [maka](https://github.com/apache/maka): Maka — local-first AI desktop assistant.
 - [opencli](https://github.com/jackwener/opencli): OpenCLI — AI-powered CLI for the web.
-- [crabclaw](https://github.com/jackwener/crabclaw): Rust + OpenClaw experiments.
+- [kaze](https://github.com/jackwener/kaze): Browser for Agent + Human.
