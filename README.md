@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://x.com/jakevin7">X</a> •
+  <a href="https://x.com/jakevin">X</a> •
   <a href="mailto:jakevingoo@gmail.com">Email</a>
 </p>
 
