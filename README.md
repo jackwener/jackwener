@@ -20,7 +20,7 @@
 I'm **jakevin** (**卡比卡比**, GitHub `@jackwener`, X `@jakevin`), an AI systems engineer and open-source maintainer bringing database-kernel rigor (WAL, event sourcing, deterministic execution) to AI agent infrastructure.
 
 - **Apache Software Foundation**: PMC Member & Committer of [Apache Arrow](https://arrow.apache.org/), [Apache DataFusion](https://datafusion.apache.org/), and [Apache Doris](https://doris.apache.org/); Co-Creator & Initial Committer of [Apache Maka (Incubating)](https://github.com/apache/maka).
-- **Engineering Background**: Previously at MegaETH, SelectDB, and ByteDance RDS; earlier internships at Tencent, Microsoft, and Douyin.
+- **Engineering Background**: Previously at SelectDB and ByteDance RDS; earlier internships at Tencent, Microsoft, and Douyin.
 - **Canonical Bio & Essays**: [jakevin.ai](https://jakevin.ai) · [bio.md](https://jakevin.ai/bio.md) · [llms.txt](https://jakevin.ai/llms.txt)
 
 ## Selected Open-Source Projects
