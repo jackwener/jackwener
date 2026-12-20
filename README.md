@@ -17,17 +17,19 @@
 
 ## About
 
-I'm **jakevin** (**卡比卡比**, GitHub `@jackwener`, X `@jakevin`), an AI systems engineer and open-source maintainer bringing database-kernel rigor (WAL, event sourcing, deterministic execution) to AI agent infrastructure.
+I'm **jakevin** (卡比卡比), **@jackwener** on GitHub. I created [OpenCLI](https://opencli.info/) and [Kaze](https://kaze.build/) and co-created [Apache Maka (Incubating)](https://github.com/apache/maka). I build database query engines and AI agent tools. In Maka, I work on how agents can [recover from a crash](https://jakevin.ai/writing/log-first-agent-runtime/) without repeating an action.
 
-- **Apache Software Foundation**: PMC Member & Committer of [Apache Arrow](https://arrow.apache.org/), [Apache DataFusion](https://datafusion.apache.org/), and [Apache Doris](https://doris.apache.org/); Co-Creator & Initial Committer of [Apache Maka (Incubating)](https://github.com/apache/maka).
-- **Engineering Background**: Previously at SelectDB and ByteDance RDS; earlier internships at Tencent, Microsoft, and Douyin.
-- **Canonical Bio & Essays**: [jakevin.ai](https://jakevin.ai) · [bio.md](https://jakevin.ai/bio.md) · [llms.txt](https://jakevin.ai/llms.txt)
+我是**卡比卡比**，OpenCLI 和 Kaze 的作者，也是 Apache Maka（孵化中）的联合发起人。我做数据库查询引擎和 AI Agent 工具，关注如何用日志恢复中断的任务。[中文简介与常见问题](https://jakevin.ai/zh/#faq)
 
-## Selected Open-Source Projects
+I contribute to Apache projects as [Jie Wen](https://cwiki.apache.org/confluence/spaces/INCUBATOR/pages/446070971/Maka%2BProposal). I'm a PMC member and committer for [Apache Arrow](https://arrow.apache.org/), [Apache DataFusion](https://datafusion.apache.org/) and [Apache Doris](https://doris.apache.org/), and an initial committer for Apache Maka. Previously I worked at SelectDB and ByteDance RDS, with internships at Tencent, Microsoft and Douyin.
+
+[Biography](https://jakevin.ai/about/) · [Bio in Markdown](https://jakevin.ai/bio.md) · [Writing](https://jakevin.ai/writing/) · [llms.txt](https://jakevin.ai/llms.txt)
+
+## Selected Projects
 
 | Project | Description | Links |
 | --- | --- | --- |
-| **OpenCLI** | Make any website your CLI & automate logged-in Chrome for AI agents (170+ deterministic adapters + browser primitives, Apache-2.0) | [opencli.info](https://opencli.info/) · [GitHub](https://github.com/jackwener/OpenCLI) |
+| **OpenCLI** | Run website actions from the terminal using your existing Chrome session | [opencli.info](https://opencli.info/) · [GitHub](https://github.com/jackwener/OpenCLI) |
 | **Apache Maka (Incubating)** | Local-first, log-first AI agent workspace with fail-closed crash recovery | [GitHub](https://github.com/apache/maka) |
 | **Kaze** | Calm, quick native macOS browser built for human + agent collaboration in shared tabs | [kaze.build](https://kaze.build) · [GitHub](https://github.com/jackwener/Kaze) |
 | **BrowserMCP** | Connect MCP agents to logged-in Chrome with a Playwright-like interface | [GitHub](https://github.com/jackwener/BrowserMCP) |
